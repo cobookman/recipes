@@ -1,5 +1,5 @@
 # Apricot Chicken
-
+[Original Recipe](https://www.thegeneticchef.com/apricot-chicken/)
 - **Servings:** 4–6
 - **Prep time:** 10 minutes
 - **Cook time:** 50 minutes
